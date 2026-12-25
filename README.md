@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://steamcommunity.com/id/VishwaXMikey31/"><picture><source media="(max-width: 760px)" srcset="./steam-m.svg"><img src="./steam.svg" width="32%" alt="Steam"></picture></a>
   <a href="https://open.spotify.com/user/31mffc2qhouaxlipkwvgnyah6m4i"><picture><source media="(max-width: 760px)" srcset="./spotify-m.svg"><img src="./spotify.svg" width="32%" alt="Spotify"></picture></a>
-  <a href="https://discord.gg/qP3x6Tpf"><picture><source media="(max-width: 760px)" srcset="./discord-m.svg"><img src="./discord.svg" width="32%" alt="Discord"></picture></a><br>
+  <a href="https://discord.com/users/1007140362789330944"><picture><source media="(max-width: 760px)" srcset="./discord-m.svg"><img src="./discord-profile.svg" width="32%" alt="Discord"></picture></a><br>
   <a href="https://guns.lol/vishwa_31"><picture><source media="(max-width: 760px)" srcset="./guns-m.svg"><img src="./guns.svg" width="23.7%" alt="guns.lol"></picture></a>
   <a href="https://t.me/VishwaXMikey31"><picture><source media="(max-width: 760px)" srcset="./telegram-m.svg"><img src="./telegram.svg" width="23.7%" alt="Telegram"></picture></a>
   <a href="https://www.reddit.com/u/Vishwa-Mikey/s/xrErnfzytk"><picture><source media="(max-width: 760px)" srcset="./reddit-m.svg"><img src="./reddit.svg" width="23.7%" alt="Reddit"></picture></a>

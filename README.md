@@ -1,4 +1,4 @@
-<p align="center"><img src="./vishwa.png?v=2" width="100%" alt="Vishwa R · Gamer, cinephile and otaku under a violet night sky"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Vishwa-R-31/Vishwa-R-31/c5c7bf925dea05fb3a2f2dc6220ea75e9cfeead0/vishwa.png" width="100%" alt="Vishwa R · Gamer, cinephile and otaku under a violet night sky"></p>
 
 <p align="center">
   <a href="https://steamcommunity.com/id/VishwaXMikey31/"><picture><source media="(max-width: 760px)" srcset="./steam-m.svg"><img src="./steam.svg" width="32%" alt="Steam"></picture></a>

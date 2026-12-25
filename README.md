@@ -1,12 +1,13 @@
-<p align="center">
-  <img src="./vishwa.png" width="100%" alt="Vishwa R — a red scarf flying over a coastal skyline at sunset">
-</p>
-
-<h2 align="center">வணக்கம்! I’m Vishwa 👋</h2>
+<p align="center"><img src="./vishwa.png?v=2" width="100%" alt="Vishwa R · Gamer, cinephile and otaku under a violet night sky"></p>
 
 <p align="center">
-  I’m learning to code from scratch.<br>
-  This is where I’ll share my first projects, what broke, and how I fixed it.
+  <a href="https://steamcommunity.com/id/VishwaXMikey31/"><picture><source media="(max-width: 760px)" srcset="./steam-m.svg"><img src="./steam.svg" width="32%" alt="Steam"></picture></a>
+  <a href="https://open.spotify.com/user/31mffc2qhouaxlipkwvgnyah6m4i"><picture><source media="(max-width: 760px)" srcset="./spotify-m.svg"><img src="./spotify.svg" width="32%" alt="Spotify"></picture></a>
+  <a href="https://discord.gg/qP3x6Tpf"><picture><source media="(max-width: 760px)" srcset="./discord-m.svg"><img src="./discord.svg" width="32%" alt="Discord"></picture></a><br>
+  <a href="https://guns.lol/vishwa_31"><picture><source media="(max-width: 760px)" srcset="./guns-m.svg"><img src="./guns.svg" width="23.7%" alt="guns.lol"></picture></a>
+  <a href="https://t.me/VishwaXMikey31"><picture><source media="(max-width: 760px)" srcset="./telegram-m.svg"><img src="./telegram.svg" width="23.7%" alt="Telegram"></picture></a>
+  <a href="https://www.reddit.com/u/Vishwa-Mikey/s/xrErnfzytk"><picture><source media="(max-width: 760px)" srcset="./reddit-m.svg"><img src="./reddit.svg" width="23.7%" alt="Reddit"></picture></a>
+  <a href="https://www.linkedin.com/in/vishwar31"><picture><source media="(max-width: 760px)" srcset="./linkedin-m.svg"><img src="./linkedin.svg" width="23.7%" alt="LinkedIn"></picture></a>
 </p>
 
-<p align="center"><strong>இப்போ தான் ஆரம்பம். 🔥</strong></p>
+<p align="center">🎮 &nbsp; Add me on <strong>Epic Games</strong> &nbsp; <code>Vishwa Raja</code></p>

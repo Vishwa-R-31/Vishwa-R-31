@@ -1,31 +1,17 @@
 <p align="center"><a href="https://vishwa-mikey-portfolio.vercel.app/"><img src="./mikey.png" width="100%" alt="Vishwa R aka Mikey — open my portfolio"></a></p>
 
 <p align="center">
-  <strong>வணக்கம்! I’m Vishwa from Tamil Nadu. In games, I go by Mikey.</strong><br>
-  I build tools for Steam and Discord. Between games, I’m into movies, anime and music.
+  <strong>வணக்கம்! I’m Mikey from Tamil Nadu.</strong> I’m into anime, films, <a href="https://vishwa-mikey-portfolio.vercel.app/gaming">games and music</a>.
 </p>
 
 <p align="center">
-  <a href="https://vishwa-mikey-portfolio.vercel.app/"><img src="./visit.svg" width="37%" alt="Visit my portfolio"></a>
-  <a href="https://vishwa-mikey-portfolio.vercel.app/gaming"><img src="./gaming.svg" width="37%" alt="See what I’m playing and listening to"></a>
+  <a href="https://vishwa-mikey-portfolio.vercel.app/"><img src="./visit.svg" width="216" alt="Visit my portfolio"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vishwa-R-31/Astra"><picture><source media="(max-width: 760px)" srcset="./mk-astra-small.svg"><img src="./mk-astra.svg" width="49%" alt="Astra · Steam build alerts for Discord · View source"></picture></a>
-  <a href="https://github.com/Vishwa-R-31/Evelyn-Adder-Releases/releases"><picture><source media="(max-width: 760px)" srcset="./mk-evelyn-small.svg"><img src="./mk-evelyn.svg" width="49%" alt="Evelyn Adder · Steam library and manifest manager for Windows · View releases"></picture></a>
+  <a href="https://github.com/Vishwa-R-31/Astra" title="Explore Astra on GitHub"><img src="./astra-cover.png" width="408" alt="Astra — Steam alerts for Discord"></a>
+  <a href="https://github.com/Vishwa-R-31/Evelyn-Adder-Releases/releases" title="View Evelyn Adder releases"><img src="./evelyn-cover.png" width="408" alt="Evelyn Adder — Steam library manager for Windows"></a>
 </p>
-
-<details>
-<summary><strong>Project previews</strong> · See an Astra alert and compare Evelyn editions</summary>
-
-<p align="center">
-  <a href="https://github.com/Vishwa-R-31/Astra#output"><picture><source media="(max-width: 760px)" srcset="./mk-patch-small.svg"><img src="./mk-patch.svg" width="49%" alt="Astra sample · Resident Evil Requiem · Public build 23634047 to 27285300 · View the Discord alert"></picture></a>
-  <a href="https://github.com/Vishwa-R-31/Evelyn-Adder-Releases#downloads"><picture><source media="(max-width: 760px)" srcset="./mk-editions-small.svg"><img src="./mk-editions.svg" width="49%" alt="Evelyn Adder on Windows · Setup adds shortcuts, Portable runs without installation · Compare downloads"></picture></a>
-</p>
-
-<p align="center"><a href="https://github.com/Vishwa-R-31/Astra#quick-start">Set up Astra</a> · <a href="https://github.com/Vishwa-R-31/Astra#command-guide">Bot commands</a> · <a href="https://github.com/Vishwa-R-31/Evelyn-Adder-Releases#explore-features">Evelyn features</a></p>
-
-</details>
 
 <p align="center">
   <a href="https://discord.com/users/1007140362789330944"><img src="./mk-discord-profile.svg" width="100" alt="Discord"></a>

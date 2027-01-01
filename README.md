@@ -1,7 +1,7 @@
 <p align="center"><a href="https://vishwa-mikey-portfolio.vercel.app/"><img src="./mikey.png" width="100%" alt="Vishwa R aka Mikey — open my portfolio"></a></p>
 
 <p align="center">
-  <strong>வணக்கம்! I’m Mikey from Tamil Nadu.</strong> I’m into anime, films, <a href="https://vishwa-mikey-portfolio.vercel.app/gaming">games and music</a>.
+  <strong>வணக்கம்! I’m Mikey from Tamil Nadu.</strong> I’m into anime, films, games and music.
 </p>
 
 <p align="center">
@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vishwa-R-31/Astra" title="Explore Astra on GitHub"><img src="./astra-cover.png" width="408" alt="Astra — Steam alerts for Discord"></a>
-  <a href="https://github.com/Vishwa-R-31/Evelyn-Adder-Releases/releases" title="View Evelyn Adder releases"><img src="./evelyn-cover.png" width="408" alt="Evelyn Adder — Steam library manager for Windows"></a>
+  <a href="https://github.com/Vishwa-R-31/Astra"><img src="./astra-tile.svg" width="362" alt="Astra — Steam alerts for Discord"></a>&nbsp;
+  <a href="https://github.com/Vishwa-R-31/Evelyn-Adder-Releases/releases"><img src="./evelyn-tile.svg" width="362" alt="Evelyn Adder — Steam library manager for Windows"></a>
 </p>
 
 <p align="center">

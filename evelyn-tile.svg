@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 362 104" width="362" height="104" role="img" aria-label="Evelyn Adder — Steam library manager">
+<rect x="1" y="3" width="360" height="98" rx="12" fill="#181311" stroke="#64462e" stroke-width="1.4"/>
+<g transform="translate(22,30) scale(2.4)" shape-rendering="crispEdges"><path fill="#fff1cd" d="M1 3h3v1h-3ZM1 4h1v1h-1ZM1 9h1v1h-1Z"/><path fill="#ffaf85" d="M1 2h6v1h-6ZM0 3h1v1h-1ZM4 3h4v1h-4ZM0 4h1v1h-1ZM2 4h7v1h-7ZM0 5h5v1h-5ZM0 8h17v1h-17ZM0 9h1v1h-1ZM0 10h1v1h-1ZM0 11h1v1h-1ZM0 12h1v1h-1ZM0 13h1v1h-1ZM0 14h1v1h-1Z"/><path fill="#ff775a" d="M9 4h8v1h-8ZM5 5h12v1h-12ZM0 6h6v1h-6ZM17 8h1v1h-1ZM2 9h15v1h-15ZM1 10h4v1h-4ZM6 10h7v1h-7ZM14 10h3v1h-3ZM1 11h3v1h-3ZM7 11h10v1h-10ZM1 12h4v1h-4ZM6 12h5v1h-5ZM12 12h5v1h-5ZM1 13h14v1h-14ZM1 14h12v1h-12ZM1 15h13v1h-13Z"/><path fill="#de4537" d="M17 5h1v1h-1ZM6 6h12v1h-12ZM17 9h1v1h-1ZM17 10h1v1h-1ZM17 11h1v1h-1ZM17 12h1v1h-1ZM15 13h3v1h-3ZM13 14h5v1h-5ZM14 15h3v1h-3Z"/><path fill="#731e20" d="M5 10h1v1h-1ZM13 10h1v1h-1ZM4 11h3v1h-3ZM5 12h1v1h-1ZM11 12h1v1h-1Z"/></g>
+<g fill="#ff775a"><path d="M55 28h3v4h4v3h-4v4h-3v-4h-4v-3h4z"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="86" y="49" font-size="24" letter-spacing="-.6" font-weight="700" fill="#fff9f1">Evelyn Adder</text>
+<text x="86" y="73" font-size="16" fill="#decfc0">Steam library manager</text></g>
+<path d="M324 41l13-13m-12 0h12v12" fill="none" stroke="#ff775a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>

@@ -1,7 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 362 104" width="362" height="104" role="img" aria-label="Astra — Steam alerts for Discord">
 <rect x="1" y="3" width="360" height="98" rx="12" fill="#181311" stroke="#64462e" stroke-width="1.4"/>
-<g transform="translate(22,30) scale(2.4)" shape-rendering="crispEdges"><path fill="#fff9d1" d="M6 3h1v1h-1ZM4 4h1v1h-1ZM4 5h1v1h-1ZM3 6h1v1h-1ZM3 7h1v1h-1Z"/><path fill="#ffe58d" d="M8 1h2v1h-2ZM11 2h1v1h-1ZM7 3h4v1h-4ZM6 4h6v1h-6ZM5 5h6v1h-6ZM4 6h7v1h-7ZM4 7h6v1h-6ZM3 8h5v1h-5ZM3 9h3v1h-3ZM3 10h1v1h-1ZM1 12h13v1h-13ZM7 15h1v1h-1Z"/><path fill="#ffbf43" d="M8 0h2v1h-2ZM7 1h1v1h-1ZM10 1h1v1h-1ZM6 2h5v1h-5ZM4 3h2v1h-2ZM11 3h3v1h-3ZM3 4h1v1h-1ZM5 4h1v1h-1ZM12 4h2v1h-2ZM3 5h1v1h-1ZM11 5h3v1h-3ZM2 6h1v1h-1ZM11 6h3v1h-3ZM2 7h1v1h-1ZM10 7h4v1h-4ZM2 8h1v1h-1ZM8 8h6v1h-6ZM2 9h1v1h-1ZM6 9h7v1h-7ZM1 10h2v1h-2ZM4 10h10v1h-10ZM1 11h13v1h-13ZM0 12h1v1h-1ZM14 12h2v1h-2ZM0 13h15v1h-15ZM8 15h3v1h-3ZM7 16h4v1h-4Z"/><path fill="#e68227" d="M14 4h1v1h-1ZM14 5h1v1h-1ZM14 6h1v1h-1ZM14 7h1v1h-1ZM14 8h2v1h-2ZM13 9h3v1h-3ZM14 10h2v1h-2ZM14 11h2v1h-2ZM16 12h2v1h-2ZM15 13h3v1h-3ZM1 14h15v1h-15ZM11 16h1v1h-1ZM8 17h3v1h-3Z"/><path fill="#99491f" d="M15 6h1v1h-1ZM15 7h1v1h-1ZM16 10h1v1h-1ZM16 11h1v1h-1ZM16 14h1v1h-1Z"/></g>
-<g fill="#ffbf43"><path d="M24 30h3v6h-3v5h-3v-8h3zm37 0h3v3h3v8h-3v-5h-3z"/></g>
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2=".6" y2="1">
+    <stop stop-color="#fff2bd"/><stop offset=".52" stop-color="#ffce58"/><stop offset="1" stop-color="#ff9f25"/>
+  </linearGradient>
+</defs>
+<g transform="translate(44 52)">
+  <ellipse rx="26" ry="9.4" transform="rotate(-35)" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M0-21C2-7 6-3 18 0 6 2.5 2 7 0 21-2 7-6 2.5-18 0-6-3-2-7 0-21Z" fill="url(#gold)" stroke="#181311" stroke-width="2.8" stroke-linejoin="round" paint-order="stroke fill"/>
+  <path d="M-15-19Q-14-14-10-14Q-14-13-15-9Q-16-13-20-14Q-16-14-15-19" fill="#ffe8a1"/>
+  <circle cx="17" cy="12" r="2" fill="#ffbe43"/>
+</g>
 <g font-family="Arial, Helvetica, sans-serif"><text x="86" y="49" font-size="24" letter-spacing="-.6" font-weight="700" fill="#fff9f1">Astra</text>
 <text x="86" y="73" font-size="16" fill="#decfc0">Steam alerts for Discord</text></g>
 <path d="M324 41l13-13m-12 0h12v12" fill="none" stroke="#ffbf43" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
